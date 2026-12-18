@@ -2,6 +2,18 @@
 
 This project analyzes DeFi protocols using public risk indicators and creates a simple risk scoring framework.
 
+## Results
+
+Protocols scored from 0 to 100 on TVL stability, age, concentration and audit history, with data from DeFiLlama.
+
+| Protocol | Score | Risk |
+|---|---:|---|
+| Aave | 94 | Low |
+| Maker | 91 | Low |
+| Uniswap | 86 | Low |
+| Lido | 85 | Low |
+| Curve | 81 | Low |
+
 ## Objective
 
 Build a lightweight DeFi risk assessment model using public on-chain and protocol data.
@@ -71,16 +83,6 @@ defi-protocol-risk-scorecard/
 - Generates CSV outputs
 - Creates automated Markdown reports
 - Compares DeFi protocol risk levels
-
-## Example Output
-
-| Protocol | Score | Risk |
-|---|---:|---|
-| Aave | 94 | Low |
-| Maker | 91 | Low |
-| Uniswap | 86 | Low |
-| Lido | 85 | Low |
-| Curve | 81 | Low |
 
 ## How to Run
 
